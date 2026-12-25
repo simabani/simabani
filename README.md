@@ -4,18 +4,19 @@ I build AI agents and 0 → 1 AI-enabled products, with a love for collaborating
 
 I'm a Staff AI Product Manager at Flip AI, where I lead the Intelligence Vertical product portfolio of Flip's AI product offering consisting of 3 teams for Ask AI & Custom Agents, native AI Workflow Automation and native enterprise grade governed AI App Builder.
 
-AI capabilities into trusted, high-impact enterprise products. Here to share and track my learnings and progress in **agent architectures, RAG grounding, human-in-the-loop governance, multi-agent trade-offs, and evals rubrics** before scaling from 0 → 1.
+Here to share and track my learnings and progress in **agent architectures, RAG grounding, human-in-the-loop governance, multi-agent trade-offs, and evals rubrics** before scaling from 0 → 1.
 
 ---
 
-### Featured AI Agents & 0 → 1 Builds
+### Portfolio Structure & Featured Builds
 
-| Project | Focus & Stack | What It Demonstrates |
-| :------ | :------------ | :------------------- |
-| **[Northstar Logistics Support Agent](https://github.com/simabani/Northstar-Logistics-Support-Agent)** | `Python` · `Pydantic AI` · `RAG` · `HITL` | Enterprise B2B support & claims agent enforcing typed CRM contracts, backend tenant isolation (`deps`), cited SLA retrieval, and Tier-3 human supervisor refund gates. |
-| **[Multi-Agents Company Help Desk](https://github.com/simabani/Multi-Agents-Company-Help-Desk)** | `Python` · `Pydantic AI` · `SubAgents` | Front-desk router orchestrating isolated IT and HR specialist sub-agents with clean context boundaries. |
-| **[My Assistant Agent](https://github.com/simabani/my-assistant-agent)** | `Python` · `smolagents` · `Gradio` | Code-executing `CodeAgent` (*Think → Act → Observe*) with live web search, custom tools, and a browser chat UI. |
-| **[Little Lift](https://github.com/simabani/Little-lift-app)** · *[Live App](https://little-lift-app.lovable.app/)* | `TypeScript` · `React` · `0 → 1 AI App` | Consumer AI wellness product supporting mental health and self-image through daily affirmations and guided reflection. |
+| Repository | Focus & Stack | What It Demonstrates |
+| :--------- | :------------ | :------------------- |
+| **[`single_agent_apps`](https://github.com/simabani/single_agent_apps)** | `Pydantic AI` · `pydantic-evals` · `smolagents` · `Gradio` | Progression from raw ReAct loops to code-executing agents and an enterprise B2B support agent with backend tenant isolation (`deps`), cited SLA RAG, Tier-3 human supervisor refund gates, and a Golden Eval suite. |
+| **[`multi_agent_apps`](https://github.com/simabani/multi_agent_apps)** | `Pydantic AI` · `SubAgents` · `Python` | Orchestrated multi-agent systems (Company IT/HR HelpDesk Router & B2B Tracking + Claims Specialists) demonstrating context isolation, forwarded security deps, and latency trade-offs. |
+| **[`ai_agent_framework_crash_course`](https://github.com/simabani/ai_agent_framework_crash_course)** | `Pydantic AI` · `Evals` · `AI PM Playbooks` | Two-track hands-on crash course (**Engineering Track** + **Interactive AI PM & Forward Deployment Track**) with 4 live CLI labs and 22 production trade-off flashcards. |
+| **[`applied_ml_projects`](https://github.com/simabani/applied_ml_projects)** | `scikit-learn` · `Python` · `Classical ML` | Predictive ML pipelines covering ad-click conversion, spam NLP classification, housing regression, and K-NN modeling. |
+| **[`Little-lift-app`](https://github.com/simabani/Little-lift-app)** · *[Live App](https://little-lift-app.lovable.app/)* | `TypeScript` · `React` · `0 → 1 AI App` | Consumer AI wellness product supporting mental health and self-image through daily affirmations and guided reflection. |
 
 ---
 
