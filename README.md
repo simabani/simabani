@@ -1,8 +1,10 @@
-# Hi, I'm Sima Banijamali 👋
+# Hi, I'm Sima 👋
 
-**Product Leader — Agentic SaaS & 0 → 1 AI Products**
+I build AI agents and 0 → 1 AI-enabled products, with a love for collaborating with Fortune 500 customers to adopt AI and agentic solutions.
 
-I thrive in ambiguous problem spaces—turning emerging AI capabilities into trusted, high-impact enterprise products. I prototype directly in code to pressure-test **agent architectures, RAG grounding, human-in-the-loop governance, multi-agent trade-offs, and evaluation rubrics** before scaling from 0 → 1.
+I'm a Staff AI Product Manager at Flip AI, where I lead the Intelligence Vertical product portfolio of Flip's AI product offering consisting of 3 teams for Ask AI & Custom Agents, native AI Workflow Automation and native enterprise grade governed AI App Builder.
+
+AI capabilities into trusted, high-impact enterprise products. Here to share and track my learnings and progress in **agent architectures, RAG grounding, human-in-the-loop governance, multi-agent trade-offs, and evals rubrics** before scaling from 0 → 1.
 
 ---
 
