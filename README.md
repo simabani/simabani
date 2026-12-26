@@ -2,11 +2,11 @@
 
 **Product Leader | Agentic B2B SaaS & AI Agents | 0 → 1 to Global Scale | Ex-Zoom, Microsoft**
 
-AI-native product leader (**MSc CS, KTH**) with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading 3 teams (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) and embedding with **Fortune 500** customers from discovery to production. I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap. *(Previously Principal PM, AI at **Zoom** · Senior PM at **Microsoft** · PM at **King**.)*
+AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading 3 teams (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) and embedding with **Fortune 500** customers from discovery to production. I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap. *(Previously Principal PM, AI at **Zoom** · Senior PM at **Microsoft** · PM at **King**.)*
 
 ### 🛠️ What I'm currently working on
 
-Focusing on open-source agent frameworks—prototyping real enterprise problems in code, validating with evals, and turning what works into reusable playbooks:
+Focusing on open-source agent frameworks—prototyping real enterprise problems in code, validating with evals, and turning what works into reusable playbooks to help product community:
 
 - **[Single-Agent Apps](https://github.com/simabani/single_agent_apps)** — Evals-first business agents with typed contracts, multi-tenant `deps` isolation, cited RAG & HITL approval gates
 - **[Multi-Agent Apps](https://github.com/simabani/multi_agent_apps)** — Specialist `SubAgents` teams benchmarking domain isolation vs. hop latency & second-order effects
@@ -17,8 +17,8 @@ Focusing on open-source agent frameworks—prototyping real enterprise problems 
 
 - **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `n8n` · `Gradio`
 - **Models & ML:** `OpenAI` · `Anthropic Claude` · `Google Gemini` · `Hugging Face` · `scikit-learn`
-- **Code & Prototyping:** `Python` · `TypeScript` · `uv` · `SQL` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
-- **Product & Analytics:** `Figma` · `Pendo` · `Jupyter` · `Jira`
+- **Code & Prototyping:** `Python`· `uv` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
+- **Product & Analytics:** `Figma` · `Mixpanel` · `Amplitude` · `Linear`
 
 ---
 
