@@ -1,7 +1,5 @@
 # Hi, I'm Sima 👋
 
-**Product Leader | Agentic B2B SaaS & AI Agents | 0 → 1 to Global Scale | Ex-Zoom, Microsoft**
-
 AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading AI & Intelligence Vertical (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) owning the AI product strategy and adoption while embedding with **Fortune 500** customers to deploy agentic solutions from discovery to production. 
 
 I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap.
