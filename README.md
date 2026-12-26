@@ -15,6 +15,8 @@ Focusing on open-source agent frameworks—prototyping real enterprise problems 
 - **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs
 - **[Applied ML Projects](https://github.com/simabani/applied_ml_projects)** & **[Little Lift](https://little-lift-app.lovable.app/)** — Classical ML pipelines and 0 → 1 AI product builds
 
+This is my personal Github page that I spend my free time exploring AI tools and building agents and and does not contain any customer specific data or use case. 
+
 ### 🧰 Tools I use
 
 - **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `n8n` · `Gradio`
