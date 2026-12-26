@@ -4,15 +4,17 @@ I build business AI agents, validate them with real evals, and turn what works i
 
 I'm a **Staff AI Product Manager at Flip AI**, where I lead the Intelligence Vertical product portfolio across **3 teams**—**Ask AI & Custom Agents**, **native AI Workflow Automation**, and our **enterprise-grade governed AI App Builder**—embedding closely with **Fortune 500 customers** from first use-case discovery through production rollout.
 
+I work across engineering and design, Sales & GTM, legal and parter directly with CEO and C-suite on product strategy, vision and building a defensible AI portfolio roadmap.
+
 ## 🛠️ What I'm building
 
 Most projects here start from real enterprise delivery problems where there isn't a playbook yet: scope the smallest high-impact agent, wire up structured data and guardrails, prove quality with evals, and turn bespoke patterns into shared primitives.
 
-Lately, I've been building and open-sourcing:
+Lately, I've been focusing on open-source frameworks, buildingÖ:
 
 - **Evals-first business agents** with typed schemas, deterministic + `LLMJudge` golden datasets, failure diagnosis, and explicit ship / no-ship launch criteria
-- **Governed single- & multi-agent architectures** weighing when to use deterministic workflows vs. single-loop agents vs. specialist `SubAgents` (and measuring latency, cost, and second-order effects)
-- **Enterprise data connectors, RAG & responsible AI guardrails** — multi-tenant `deps` isolation, cited policy retrieval, risk-tiered tool permissions, and Human-in-the-Loop approval gates
+- **Governed single- & multi-agents** weighing when to use deterministic workflows vs. single-loop agents vs. specialist `SubAgents` (and measuring latency, cost, and second-order effects)
+- **MCPs, RAG & responsible AI guardrails** — multi-tenant `deps` isolation, cited policy retrieval, risk-tiered tool permissions, and Human-in-the-Loop approval gates
 - **Reusable forward-deployment playbooks & code-first crash courses** on **Pydantic AI** to coach PMs and engineering pods on AI-native delivery
 
 Everything here is built to be cloned, run in the terminal, red-teamed, and adapted:
