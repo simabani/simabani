@@ -10,6 +10,7 @@ I work across Engineering, Design, Sales/GTM, and Legal—partnering directly wi
 
 Focusing on open-source agent frameworks; converting real enterprise problems into agentic solutions:
 
+- **[Awesome LLM Apps](https://github.com/simabani/awesome-llm-apps)** — **[Starter](https://github.com/simabani/awesome-llm-apps/tree/main/starter_ai_agents)** → **[Advanced](https://github.com/simabani/awesome-llm-apps/tree/main/advanced_ai_agents)** `single_agent_apps` & `multi_agent_apps` lab (`Agno`, `Pydantic AI`, `OpenAI SDK`) built with a Forward-Deployment PM lens on tool grounding, guardrails & evals
 - **[Single-Agent Apps](https://github.com/simabani/single_agent_apps)** — Evals-first business agents with typed contracts, multi-tenant `deps` isolation, cited RAG & HITL approval gates
 - **[Multi-Agent Apps](https://github.com/simabani/multi_agent_apps)** — Specialist `SubAgents` teams benchmarking domain isolation vs. hop latency & second-order effects
 - **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs
@@ -19,7 +20,7 @@ _Note: This is my personal GitHub page where I spend my free time exploring AI t
 
 ### 🧰 Tools I use
 
-- **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `Gradio`
+- **Agents, MCP & Evals:** `Pydantic AI` · `Agno` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `Gradio`
 - **Models & ML:** `OpenAI` · `Claude Code` · `Google Gemini` · `Hugging Face` · `scikit-learn`
 - **Code & Prototyping:** `Python`· `uv` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
 - **Observability & Analytics:** `LogFire` · `Elastic Search` · `Mixpanel` · `Amplitude`
