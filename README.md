@@ -2,7 +2,9 @@
 
 **Product Leader | Agentic B2B SaaS & AI Agents | 0 → 1 to Global Scale | Ex-Zoom, Microsoft**
 
-AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading 3 teams (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) and embedding with **Fortune 500** customers from discovery to production. I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap. *(Previously Principal PM, AI at **Zoom** · Senior PM at **Microsoft** · PM at **King**.)*
+AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading 3 teams (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) and embedding with **Fortune 500** customers from discovery to production. 
+
+I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap.
 
 ### 🛠️ What I'm currently working on
 
