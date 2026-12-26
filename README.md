@@ -9,7 +9,7 @@ I work across Engineering, Design, Sales/GTM, and Legal—partnering directly wi
 Focusing on open-source agent frameworks; converting real enterprise problems into agentic solutions:
 
 - **[Awesome LLM Apps](https://github.com/simabani/awesome-llm-apps)** — **[Starter](https://github.com/simabani/awesome-llm-apps/tree/main/starter_ai_agents)** → **[Advanced](https://github.com/simabani/awesome-llm-apps/tree/main/advanced_ai_agents)** `single_agent_apps` & `multi_agent_apps` lab (`Agno`, `Pydantic AI`, `OpenAI SDK`) built with a Forward-Deployment PM lens on tool grounding, guardrails & evals
-- **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs
+- **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs, plus an **OpenAI Agents SDK** track (in progress)
 - **[Applied ML Projects](https://github.com/simabani/applied_ml_projects)** & **[Little Lift](https://little-lift-app.lovable.app/)** — Classical ML pipelines and 0 → 1 AI product builds
 
 _Note: This is my personal GitHub page where I spend my free time exploring AI tools and building agents; it does not contain any customer-specific data or use cases._
