@@ -10,7 +10,7 @@ I work across engineering and design, Sales & GTM, legal and parter directly wit
 
 Most projects here start from real enterprise delivery problems where there isn't a playbook yet: scope the smallest high-impact agent, wire up structured data and guardrails, prove quality with evals, and turn bespoke patterns into shared primitives.
 
-Lately, I've been focusing on open-source frameworks, buildingÖ:
+Lately, I've been focusing on open-source frameworks, building:
 
 - **Evals-first business agents** with typed schemas, deterministic + `LLMJudge` golden datasets, failure diagnosis, and explicit ship / no-ship launch criteria
 - **Governed single- & multi-agents** weighing when to use deterministic workflows vs. single-loop agents vs. specialist `SubAgents` (and measuring latency, cost, and second-order effects)
