@@ -1,36 +1,35 @@
 # Hi, I'm Sima 👋
 
-I build AI agents, pressure-test them in code, and share what I learn along the way.
+I build business AI agents, validate them with real evals, and turn what works into reusable playbooks.
 
-I'm a **Staff AI Product Manager at Flip AI**, where I lead the Intelligence Vertical product portfolio across **3 teams**: **Ask AI & Custom Agents**, **native AI Workflow Automation**, and our **enterprise-grade governed AI App Builder**, collaborating closely with Fortune 500 customers to adopt agentic solutions.
+I'm a **Staff AI Product Manager at Flip AI**, where I lead the Intelligence Vertical product portfolio across **3 teams**—**Ask AI & Custom Agents**, **native AI Workflow Automation**, and our **enterprise-grade governed AI App Builder**—embedding closely with **Fortune 500 customers** from first use-case discovery through production rollout.
 
 ## 🛠️ What I'm building
 
-Most of my side projects start the same way: I run into a thorny enterprise AI question, build the smallest runnable version, try to break it, and document the trade-offs.
+Most projects here start from real enterprise delivery problems where there isn't a playbook yet: scope the smallest high-impact agent, wire up structured data and guardrails, prove quality with evals, and turn bespoke patterns into shared primitives.
 
-Lately, I've been exploring and open-sourcing:
+Lately, I've been building and open-sourcing:
 
-- **Governed single-loop agents** with typed CRM contracts, multi-tenant `deps` isolation, and Tier-3 human-in-the-loop approval gates
-- **Multi-agent specialist teams** that split overloaded toolsets across isolated routers and domain agents (with real latency benchmarks)
-- **RAG, tool permissions, and golden-dataset evals** — the less glamorous parts that make enterprise agents trustworthy in production
-- **Code-first crash courses & flashcards** on **Pydantic AI** tailored for both builders and AI / Forward Deployment Product Managers
-- **0 → 1 AI consumer & workflow experiments**, from mental-wellness apps to applied ML pipelines
+- **Evals-first business agents** with typed schemas, deterministic + `LLMJudge` golden datasets, failure diagnosis, and explicit ship / no-ship launch criteria
+- **Governed single- & multi-agent architectures** weighing when to use deterministic workflows vs. single-loop agents vs. specialist `SubAgents` (and measuring latency, cost, and second-order effects)
+- **Enterprise data connectors, RAG & responsible AI guardrails** — multi-tenant `deps` isolation, cited policy retrieval, risk-tiered tool permissions, and Human-in-the-Loop approval gates
+- **Reusable forward-deployment playbooks & code-first crash courses** on **Pydantic AI** to coach PMs and engineering pods on AI-native delivery
 
 Everything here is built to be cloned, run in the terminal, red-teamed, and adapted:
 
-**[Explore Single-Agent Apps →](https://github.com/simabani/single_agent_apps)** · **[Explore Multi-Agent Teams →](https://github.com/simabani/multi_agent_apps)** · **[Take the Pydantic AI Crash Course →](https://github.com/simabani/ai_agent_framework_crash_course)** · **[Applied ML Projects →](https://github.com/simabani/applied_ml_projects)**
+**[Explore Single-Agent Apps →](https://github.com/simabani/single_agent_apps)** · **[Explore Multi-Agent Teams →](https://github.com/simabani/multi_agent_apps)** · **[Take the Pydantic AI & FDPM Crash Course →](https://github.com/simabani/ai_agent_framework_crash_course)** · **[Applied ML Pipelines →](https://github.com/simabani/applied_ml_projects)**
 
 ## 👩‍💻 A bit about me
 
-I work at the intersection of **0 → 1 AI product strategy, agentic architecture, and enterprise customer adoption**—turning ambiguous capabilities into governed products teams can ship and Fortune 500 security teams can sign off on.
+I operate at the intersection of **forward-deployed enterprise AI delivery, system architecture trade-offs, and core platform strategy**—partnering hands-on with engineering pods and client executives to take AI solutions from ambiguous 0 → 1 pilots to scaled, measurable production, then abstracting recurring client needs back into shared product capabilities.
 
-Across my product career, I've built and scaled products with teams at **Zoom (Workvivo)**, **Microsoft**, **King**, **Swedbank**, and **Star Stable**, spoken at **8+ product & AI conferences** (including ProductTank & ProductCamp Dublin), and been honored with the **Zoom Most Valuable Employee Award** and a **Nordic Women in Tech Award** nomination.
+Before Flip AI, I built and scaled B2B and consumer products with teams at **Zoom (Workvivo)**, **Microsoft**, **King**, **Swedbank**, and **Star Stable**. I regularly speak on **AI Product Management beyond the hype** (**8+ talks** including ProductTank & ProductCamp Dublin), and have been recognized with the **Zoom Most Valuable Employee Award** and a **Nordic Women in Tech Award** nomination.
 
 ## ☕ Beyond GitHub
 
-I've mentored **50+ aspiring and transitioning Product Managers** on breaking into product and AI ([1:1 mentoring on Topmate](https://topmate.io/simab)), and built **[Little Lift](https://little-lift-app.lovable.app/)**, an AI wellness app for daily affirmations and guided reflection.
+I love coaching other PMs on **AI-native product practices**—I've mentored **50+ aspiring and practicing Product Managers** ([1:1 mentoring on Topmate](https://topmate.io/simab)) and built **[Little Lift](https://little-lift-app.lovable.app/)**, a 0 → 1 AI wellness app for daily reflection.
 
-If you're building with AI agents, scaling agentic SaaS, or tackling enterprise AI governance, I'd love to connect:
+If you're deploying business agents in the enterprise, designing eval harnesses, or scaling 0 → 1 AI products, I'd love to connect:
 
 - 💼 **LinkedIn:** [linkedin.com/in/simaban](https://www.linkedin.com/in/simaban/)
 - 🌐 **Portfolio & Talks:** [simabani.lovable.app](https://simabani.lovable.app/)
