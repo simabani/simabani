@@ -2,27 +2,27 @@
 
 **Product Leader | Agentic B2B SaaS & AI Agents | 0 → 1 to Global Scale | Ex-Zoom, Microsoft**
 
-AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading 3 teams (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) and embedding with **Fortune 500** customers from discovery to production. 
+AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading AI & Intelligence Vertical (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) owning the AI product strategy and adoption while embedding with **Fortune 500** customers to deploy agentic solutions from discovery to production. 
 
 I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap.
 
 ### 🛠️ What I'm currently working on
 
-Focusing on open-source agent frameworks—prototyping real enterprise problems in code, validating with evals, and turning what works into reusable playbooks to help product community:
+Focusing on open-source agent frameworks; converting real enterprise problems into agentic solutions:
 
 - **[Single-Agent Apps](https://github.com/simabani/single_agent_apps)** — Evals-first business agents with typed contracts, multi-tenant `deps` isolation, cited RAG & HITL approval gates
 - **[Multi-Agent Apps](https://github.com/simabani/multi_agent_apps)** — Specialist `SubAgents` teams benchmarking domain isolation vs. hop latency & second-order effects
 - **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs
 - **[Applied ML Projects](https://github.com/simabani/applied_ml_projects)** & **[Little Lift](https://little-lift-app.lovable.app/)** — Classical ML pipelines and 0 → 1 AI product builds
 
-Note: This is my personal GitHub page where I spend my free time exploring AI tools and building agents; it does not contain any customer-specific data or use cases.
+_Note: This is my personal GitHub page where I spend my free time exploring AI tools and building agents; it does not contain any customer-specific data or use cases._
 
 ### 🧰 Tools I use
 
-- **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `n8n` · `Gradio`
-- **Models & ML:** `OpenAI` · `Anthropic Claude` · `Google Gemini` · `Hugging Face` · `scikit-learn`
+- **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `Gradio`
+- **Models & ML:** `OpenAI` · `Claude Code` · `Google Gemini` · `Hugging Face` · `scikit-learn`
 - **Code & Prototyping:** `Python`· `uv` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
-- **Product & Analytics:** `Figma` · `Mixpanel` · `Amplitude` · `Linear`
+- **Observability & Analytics:** `LogFire` · `Elastic Search` · `Mixpanel` · `Amplitude`
 
 ---
 
