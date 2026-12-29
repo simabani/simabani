@@ -4,7 +4,7 @@
 
 > At **[Flip AI](https://getflip.com/)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.
 
-> I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
+> I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
 
 ## 🔁 How I work
 
