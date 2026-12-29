@@ -11,7 +11,7 @@
 >
 > I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
 
-![14+ years, 0 to 1 AI products, 8-figure ARR, 20+ PM mentees](./assets/stats-dark.svg)
+![14+ years, 0 to 1 AI products, 8-figure ARR, 20+ PM mentees](./assets/stats-wave.svg)
 
 ## 🔁 How I work
 
@@ -20,10 +20,10 @@
 ## 🛸 Side quests
 
 <p align="center">
-<a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library-dark.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
-<a href="https://github.com/simabani/ai_agent_framework_crash_course"><img src="./assets/course-dark.svg" alt="Agent Crash Course: Pydantic AI and OpenAI Agents SDK" width="49%"></a>
-<a href="https://github.com/simabani/applied_ml_projects"><img src="./assets/ml-dark.svg" alt="Applied ML Projects: classical ML pipelines" width="49%"></a>
-<a href="https://little-lift-app.lovable.app/"><img src="./assets/littlelift-dark.svg" alt="Little Lift: a 0 to 1 AI product build" width="49%"></a>
+<a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library-orbit.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
+<a href="https://github.com/simabani/ai_agent_framework_crash_course"><img src="./assets/course-orbit.svg" alt="Agent Crash Course: Pydantic AI and OpenAI Agents SDK" width="49%"></a>
+<a href="https://github.com/simabani/applied_ml_projects"><img src="./assets/ml-orbit.svg" alt="Applied ML Projects: classical ML pipelines" width="49%"></a>
+<a href="https://little-lift-app.lovable.app/"><img src="./assets/littlelift-orbit.svg" alt="Little Lift: a 0 to 1 AI product build" width="49%"></a>
 </p>
 
 ## 🧰 Toolbelt
