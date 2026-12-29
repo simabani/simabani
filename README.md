@@ -1,6 +1,6 @@
 ![Hi, I'm Sima](./assets/header-v4.svg)
 
-![14+ years, 8-figure ARR, 20+ PM mentees](./assets/stats-v2.svg)
+![14+ years, 0 to 1 AI products, 8-figure ARR, product strategy and expansion, 20+ PM mentees](./assets/stats-v3.svg)
 
 **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. I embed with **Fortune 500** customers from discovery to production, working cross-functionally with Engineering, Design, Forward Deployed Engineers, GTM and Legal, and with the C-suite on portfolio strategy.
 
