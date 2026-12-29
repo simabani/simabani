@@ -1,6 +1,6 @@
 ![Hi, I'm Sima, Staff AI Product Manager](./assets/header.svg)
 
-![14+ years, 8-figure ARR, 200M+ monthly active users, 20+ PM mentees](./assets/stats.svg)
+![14+ years, 8-figure ARR, 20+ PM mentees](./assets/stats.svg)
 
 **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. I embed with **Fortune 500** customers, from discovery to production.
 
