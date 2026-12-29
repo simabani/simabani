@@ -30,4 +30,4 @@
 
 ![Toolbelt. Agents and evals: Pydantic AI, pydantic-evals, OpenAI SDK, MCP, RAG. Models and ML: OpenAI, Claude Code, Google Gemini, Hugging Face, QWEN. Build: Python, uv, Git, Antigravity, Lovable. Observe: Pydantic LogFire, OpenTelemetry, Elastic Search, Mixpanel, Amplitude](./assets/toolbelt-orbit.svg)
 
-<sub>This is my personal GitHub, where I spend my free time exploring AI tools and building agents. It does not contain any customer-specific data or use cases.</sub>
+<sub>**Disclaimer**: This is my personal GitHub, where I spend my free time exploring AI tools and building agents. It does not contain any customer-specific data or use cases.</sub>
