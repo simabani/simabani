@@ -1,4 +1,4 @@
-![Hi, I'm Sima, Staff AI Product Manager](./assets/header-orbit.svg)
+![Hi, I'm Sima](./assets/header-v4.svg)
 
 ![14+ years, 8-figure ARR, 20+ PM mentees](./assets/stats-v2.svg)
 
