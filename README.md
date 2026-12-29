@@ -1,6 +1,6 @@
 ![Hi, I'm Sima](./assets/header-v6.svg)
 
-![14+ years, 0 to 1 AI products, 8-figure ARR, product strategy and expansion, 20+ PM mentees](./assets/stats-v3.svg)
+![14+ years, 0 to 1 AI products, 8-figure ARR, 20+ PM mentees](./assets/stats-v4.svg)
 
 > At **[Flip AI](https://getflip.com/)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.
 
