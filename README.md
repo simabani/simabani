@@ -8,13 +8,7 @@
 
 ## 🔁 How I work
 
-```mermaid
-flowchart LR
-  A(["🔭 Discover with customers"]) ==> B(["🧩 Design with engineering pods"]) ==> C(["🧪 Build evals and guardrails"]) ==> D(["🛰️ Pilot programs"]) ==> E(["🚀 Ship"])
-  E -. learn .-> A
-  classDef s fill:#c4b5fd,stroke:#7c3aed,stroke-width:2px,color:#111
-  class A,B,C,D,E s
-```
+![How I work: discover and validate with customers, design, evaluate, pilot, ship, drive adoption, and learn. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work.svg)
 
 ## 🛸 Side quests
 
