@@ -1,4 +1,4 @@
-![Hi, I'm Sima](./assets/header-v5.svg)
+![Hi, I'm Sima](./assets/header-v6.svg)
 
 ![14+ years, 0 to 1 AI products, 8-figure ARR, product strategy and expansion, 20+ PM mentees](./assets/stats-v3.svg)
 
