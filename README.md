@@ -1,20 +1,20 @@
-![Hi, I'm Sima, Staff AI Product Manager](./assets/header.svg)
+![Hi, I'm Sima, Staff AI Product Manager](./assets/header-galaxy.svg)
 
 ![14+ years, 8-figure ARR, 20+ PM mentees](./assets/stats-v2.svg)
 
-**Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading Intelligence Vertical (**Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.) I embed with **Fortune 500** customers, from discovery to production, working functionally with Engineering & Design, Forward Deployed Engineers, GTM and Legal, plus the C-suite on portfolio strategy.
-
+**Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. I embed with **Fortune 500** customers from discovery to production, working cross-functionally with Engineering, Design, Forward Deployed Engineers, GTM and Legal, and with the C-suite on portfolio strategy.
 
 ## 🔁 How I work
 
 ```mermaid
 flowchart LR
-  A(["🔍 Discover with customers"]) ==> B(["🧩 Design the agent with engineering pods"]) ==> C(["🧪 Develop the evals and guardrails"]) ==> D(["Pilot Porgrams"]) ==> D(["🚀 Ship"])
-  D -. learn .-> A
+  A(["🔭 Discover with customers"]) ==> B(["🧩 Design with engineering pods"]) ==> C(["🧪 Build evals and guardrails"]) ==> D(["🛰️ Pilot programs"]) ==> E(["🚀 Ship"])
+  E -. learn .-> A
   classDef s fill:#c4b5fd,stroke:#7c3aed,stroke-width:2px,color:#111
-  class A,B,C,D s
+  class A,B,C,D,E s
 ```
-## 🎮 Side quests
+
+## 🛸 Side quests
 
 <p align="center">
 <a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
@@ -27,7 +27,7 @@ flowchart LR
 
 ![Toolbelt: agents and evals, models, build and observability tools](./assets/toolbelt.svg)
 
-## 👋 Say hi
+## 🪐 Say hi
 
 💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
 
