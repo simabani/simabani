@@ -1,12 +1,17 @@
 ![Hi, I'm Sima](./assets/header-v6.svg)
 
-**👋 Say hi:** 💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
-
-![14+ years, 0 to 1 AI products, 8-figure ARR, 20+ PM mentees](./assets/stats-v4.svg)
+<p align="center">
+<a href="https://www.linkedin.com/in/simaban/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
+<a href="https://simabani.lovable.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio &amp; Talks" height="36"></a>
+<a href="https://topmate.io/simab"><img src="./assets/btn-mentoring.svg" alt="1:1 PM Mentoring" height="36"></a>
+<a href="https://www.superme.ai/sima"><img src="./assets/btn-agent.svg" alt="Chat with my AI Agent" height="36"></a>
+</p>
 
 > At **[Flip AI](https://getflip.com/)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.
-
+>
 > I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
+
+![14+ years, 0 to 1 AI products, 8-figure ARR, 20+ PM mentees](./assets/stats-v4.svg)
 
 ## 🔁 How I work
 
