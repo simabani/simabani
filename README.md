@@ -1,4 +1,4 @@
-![Hi, I'm Sima](./assets/header-navy.svg)
+![Hi, I'm Sima. I turn messy enterprise problems into AI products and agents that behave.](./assets/header-wave.webp)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/simaban/"><img src="./assets/btn-linkedin-navy.svg" alt="LinkedIn" height="36"></a>
