@@ -1,4 +1,4 @@
-![Hi, I'm Sima. I turn messy enterprise problems into AI products and agents that behave.](./assets/header-wave-v2.webp)
+![Hi, I'm Sima. I turn messy enterprise problems into AI products and agents that behave.](./assets/header-wave-v4.webp)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/simaban/"><img src="./assets/btn-linkedin-dark.svg" alt="LinkedIn" height="36"></a>
