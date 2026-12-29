@@ -2,20 +2,18 @@
 
 ![14+ years, 8-figure ARR, 20+ PM mentees](./assets/stats-v2.svg)
 
-**Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. I embed with **Fortune 500** customers, from discovery to production.
+**Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading Intelligence Vertical (**Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.) I embed with **Fortune 500** customers, from discovery to production, working functionally with Engineering & Design, Forward Deployed Engineers, GTM and Legal, plus the C-suite on portfolio strategy.
+
 
 ## 🔁 How I work
 
 ```mermaid
 flowchart LR
-  A(["🔍 Discover"]) ==> B(["🧩 Design the agent"]) ==> C(["🧪 Evals and guardrails"]) ==> D(["🚀 Ship"])
+  A(["🔍 Discover with customers"]) ==> B(["🧩 Design the agent with engineering pods"]) ==> C(["🧪 Develop the evals and guardrails"]) ==> D(["Pilot Porgrams"]) ==> D(["🚀 Ship"])
   D -. learn .-> A
   classDef s fill:#c4b5fd,stroke:#7c3aed,stroke-width:2px,color:#111
   class A,B,C,D s
 ```
-
-With Engineering, Design, GTM and Legal, plus the CEO and C-suite on portfolio strategy.
-
 ## 🎮 Side quests
 
 <p align="center">
