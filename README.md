@@ -23,4 +23,4 @@ _Note: This is my personal GitHub page where I spend my free time exploring AI t
 
 ---
 
-💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring (50+ mentees)](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
+💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring (20+ mentees)](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
