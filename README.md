@@ -1,26 +1,36 @@
-# Hi, I'm Sima 👋
+![Hi, I'm Sima, Staff AI Product Manager](./assets/header.svg)
 
-AI-native product builder with **14+ years** scaling products from **0 → 1 to 8-figure ARR and 200M+ MAU**. Currently **Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading AI & Intelligence Vertical (**Ask AI & Custom Agents**, **AI Workflow Automation**, and **Governed AI App Builder**) owning the AI product strategy and adoption while embedding with **Fortune 500** customers to deploy agentic solutions from discovery to production. 
+![14+ years, 8-figure ARR, 200M+ monthly active users, 20+ PM mentees](./assets/stats.svg)
 
-I work across Engineering, Design, Sales/GTM, and Legal—partnering directly with the CEO and C-suite on vision and a defensible AI portfolio roadmap.
+**Staff AI Product Manager at [Flip AI](https://getflip.com)**, leading **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. I embed with **Fortune 500** customers, from discovery to production.
 
-### 🛠️ What I'm currently working on
+## 🔁 How I work
 
-Focusing on open-source agent frameworks; converting real enterprise problems into agentic solutions:
+```mermaid
+flowchart LR
+  A(["🔍 Discover"]) ==> B(["🧩 Design the agent"]) ==> C(["🧪 Evals and guardrails"]) ==> D(["🚀 Ship"])
+  D -. learn .-> A
+  classDef s fill:#c4b5fd,stroke:#7c3aed,stroke-width:2px,color:#111
+  class A,B,C,D s
+```
 
-- **[Awesome LLM Apps](https://github.com/simabani/awesome-llm-apps)** — **[Starter](https://github.com/simabani/awesome-llm-apps/tree/main/starter_ai_agents)** → **[Advanced](https://github.com/simabani/awesome-llm-apps/tree/main/advanced_ai_agents)** `single_agent_apps` & `multi_agent_apps` lab (`Agno`, `Pydantic AI`, `OpenAI SDK`) built with a Forward-Deployment PM lens on tool grounding, guardrails & evals
-- **[AI Agent Framework Crash Course](https://github.com/simabani/ai_agent_framework_crash_course)** — Code-first **Pydantic AI** tracks & interactive CLI labs for Builders and AI / Forward Deployment PMs, plus an **OpenAI Agents SDK** track (in progress)
-- **[Applied ML Projects](https://github.com/simabani/applied_ml_projects)** & **[Little Lift](https://little-lift-app.lovable.app/)** — Classical ML pipelines and 0 → 1 AI product builds
+With Engineering, Design, GTM and Legal, plus the CEO and C-suite on portfolio strategy.
 
-_Note: This is my personal GitHub page where I spend my free time exploring AI tools and building agents; it does not contain any customer-specific data or use cases._
+## 🎮 Side quests
 
-### 🧰 Tools I use
+<p align="center">
+<a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
+<a href="https://github.com/simabani/ai_agent_framework_crash_course"><img src="./assets/course.svg" alt="Agent Crash Course: Pydantic AI and OpenAI Agents SDK" width="49%"></a>
+<a href="https://github.com/simabani/applied_ml_projects"><img src="./assets/ml.svg" alt="Applied ML Projects: classical ML pipelines" width="49%"></a>
+<a href="https://little-lift-app.lovable.app/"><img src="./assets/littlelift.svg" alt="Little Lift: a 0 to 1 AI product build" width="49%"></a>
+</p>
 
-- **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `OpenAI SDK` · `MCP` · `RAG`
-- **Models & ML:** `OpenAI` · `Claude Code` · `Google Gemini` · `Hugging Face` · `QWEN`
-- **Code & Prototyping:** `Python`· `uv` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
-- **Observability & Analytics:** `Pydantic LogFire` · `OpenTelemetry` · `Elastic Search` · `Mixpanel` · `Amplitude`
+## 🧰 Toolbelt
 
----
+![Toolbelt: agents and evals, models, build and observability tools](./assets/toolbelt.svg)
 
-💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring (20+ mentees)](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
+## 👋 Say hi
+
+💼 [LinkedIn](https://www.linkedin.com/in/simaban/) · 🌐 [Portfolio & Talks](https://simabani.lovable.app/) · 🎯 [1:1 PM Mentoring](https://topmate.io/simab) · 🤖 [Chat with my AI Agent](https://www.superme.ai/sima)
+
+<sub>This is my personal GitHub, where I spend my free time exploring AI tools and building agents. It does not contain any customer-specific data or use cases.</sub>
