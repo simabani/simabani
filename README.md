@@ -15,7 +15,7 @@
 
 ## 🔁 How I work
 
-![How I work: discover and validate with customers, design, let evals decide what ships, pilot, ship and hand off, drive adoption, and turn learnings into playbooks. I measure product analytics, observability, monitoring and business KPIs. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work-dark.svg)
+![How I work: discover and validate with customers, design AI products and agents, let evals decide what ships, pilot, ship and hand off, drive adoption. Learnings become playbooks. I measure product analytics, observability, monitoring and business KPIs, and demo to Sales, Legal and GTM.](./assets/how-i-work-orbit.svg)
 
 ## 🛸 Side quests
 
