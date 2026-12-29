@@ -8,7 +8,7 @@
 
 ## 🔁 How I work
 
-![How I work: discover and validate with customers, design, evaluate, pilot, ship, drive adoption, and learn. I measure product analytics, observability, monitoring and business KPIs. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work-v2.svg)
+![How I work: discover and validate with customers, design, let evals decide what ships, pilot, ship and hand off, drive adoption, and turn learnings into playbooks. I measure product analytics, observability, monitoring and business KPIs. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work-v3.svg)
 
 ## 🛸 Side quests
 
