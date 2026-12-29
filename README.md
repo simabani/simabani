@@ -2,9 +2,11 @@
 
 ![14+ years, 0 to 1 AI products, 8-figure ARR, product strategy and expansion, 20+ PM mentees](./assets/stats-v3.svg)
 
-At **[Flip AI](https://getflip.com)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**. 
+> [!NOTE]
+> At **[Flip AI](https://getflip.com/)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.
 
-I embed with Fortune 500 customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
+> [!TIP]
+> I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
 
 ## 🔁 How I work
 
