@@ -16,10 +16,10 @@ _Note: This is my personal GitHub page where I spend my free time exploring AI t
 
 ### 🧰 Tools I use
 
-- **Agents, MCP & Evals:** `Pydantic AI` · `Agno` · `pydantic-evals` · `smolagents` · `MCP` · `RAG` · `Gradio`
-- **Models & ML:** `OpenAI` · `Claude Code` · `Google Gemini` · `Hugging Face` · `scikit-learn`
+- **Agents, MCP & Evals:** `Pydantic AI` · `pydantic-evals` · `OpenAI SDK` · `MCP` · `RAG`
+- **Models & ML:** `OpenAI` · `Claude Code` · `Google Gemini` · `Hugging Face` · `QWEN`
 - **Code & Prototyping:** `Python`· `uv` · `Git` · `Antigravity` · `Claude Code` · `Lovable`
-- **Observability & Analytics:** `LogFire` · `Elastic Search` · `Mixpanel` · `Amplitude`
+- **Observability & Analytics:** `Pydantic LogFire` · `OpenTelemetry` · `Elastic Search` · `Mixpanel` · `Amplitude`
 
 ---
 
