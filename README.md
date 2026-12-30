@@ -22,7 +22,7 @@
 
 ![How I work: discover and validate with customers, design, let evals decide what ships, pilot, ship and hand off, drive adoption, and turn learnings into playbooks. I measure product analytics, observability, monitoring and business KPIs. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work-v5.svg)
 
-## 🛸 Side quests
+## 🛸 What I build after hours
 
 <p align="center">
 <a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library-orbit.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
