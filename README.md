@@ -13,6 +13,8 @@
 
 ![14+ years building products, 0 to 1 AI products, 10-figure ARR, 300M+ monthly active users, 20+ PM mentees](./assets/stats-wave-v2.svg)
 
+<sub>Scale figures reflect products I've worked on.</sub>
+
 ## 🔁 How I work
 
 ![How I work: discover and validate with customers, design, let evals decide what ships, pilot, ship and hand off, drive adoption, and turn learnings into playbooks. I measure product analytics, observability, monitoring and business KPIs. Throughout, I present and demo to Sales, Legal and GTM.](./assets/how-i-work-v5.svg)
