@@ -15,7 +15,7 @@
 - **Embed** with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal
 - **Align** with the C-suite on the business KPIs that matter
 
-![14+ years building products, 0 to 1 AI products, 10-figure ARR, 300M+ monthly active users, 20+ PM mentees](./assets/stats-calm.svg)<br>
+![14+ years building products, 0 to 1 AI products, 9-figure ARR, 300M+ monthly active users, 20+ PM mentees](./assets/stats-calm-v2.svg)<br>
 <sub>* Scale figures reflect products I've worked on.</sub>
 
 ## 🔁 How I work
