@@ -7,11 +7,13 @@
 <a href="https://www.superme.ai/sima"><img src="./assets/btn-agent-dark.svg" alt="Chat with my AI Agent" height="36"></a>
 </p>
 
-> At **[Flip AI](https://getflip.com/)**, I lead the Intelligence vertical: **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**.
->
-> I embed with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal. With the C-suite, I align on the business KPIs that matter.
+## 👩‍💻 What I do
 
-![14+ years building products, 0 to 1 AI products, 10-figure ARR, 300M+ monthly active users, 20+ PM mentees](./assets/stats-wave-v3.svg)<br>
+- **Lead** the Intelligence vertical at [Flip AI](https://getflip.com/): **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**
+- **Embed** with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal
+- **Align** with the C-suite on the business KPIs that matter
+
+![14+ years building products, 0 to 1 AI products, 10-figure ARR, 300M+ monthly active users, 20+ PM mentees](./assets/stats-calm.svg)<br>
 <sub>* Scale figures reflect products I've worked on.</sub>
 
 ## 🔁 How I work
