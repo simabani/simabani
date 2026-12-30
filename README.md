@@ -31,7 +31,7 @@
 <a href="https://little-lift-app.lovable.app/"><img src="./assets/littlelift-orbit.svg" alt="Little Lift: a 0 to 1 AI product build" width="49%"></a>
 </p>
 
-## 🧰 Toolbelt
+## 🧰 My toolbelt
 
 | | |
 |---|---|
