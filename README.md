@@ -9,6 +9,8 @@
 
 ## 👩‍💻 What I do
 
+**Staff AI Product Builder**
+
 - **Lead** the Intelligence vertical at [Flip AI](https://getflip.com/): **Ask AI & Custom Agents**, **AI Workflow Automation** and a **Governed AI App Builder**
 - **Embed** with **Fortune 500** customers from discovery to launch, alongside Engineering, Design, Forward Deployed Engineers, Sales, GTM and Legal
 - **Align** with the C-suite on the business KPIs that matter
