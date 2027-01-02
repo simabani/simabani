@@ -27,10 +27,10 @@
 
 <p align="center">
 <a href="https://github.com/simabani/awesome-llm-apps"><img src="./assets/library-orbit.svg" alt="Awesome LLM Apps: my agent library" width="49%"></a>
+<a href="https://github.com/simabani/AI-Agents-Course-for-PMs"><img src="./assets/agents-pm-orbit.svg" alt="AI Agents for PMs: a plain-language course on agentic solutions" width="49%"></a>
 <a href="https://github.com/simabani/ai_agent_framework_crash_course"><img src="./assets/course-orbit.svg" alt="Agent Crash Course: Pydantic AI and OpenAI Agents SDK" width="49%"></a>
 <a href="https://github.com/simabani/applied_ml_projects"><img src="./assets/ml-orbit.svg" alt="Applied ML Projects: classical ML pipelines" width="49%"></a>
 <a href="https://little-lift-app.lovable.app/"><img src="./assets/littlelift-orbit.svg" alt="Little Lift: a 0 to 1 AI product build" width="49%"></a>
-<a href="https://github.com/simabani/AI-Agents-Course-for-PMs"><img src="./assets/agents-pm-orbit.svg" alt="AI Agents for PMs: a plain-language course on agentic solutions" width="49%"></a>
 </p>
 
 ## 🧰 My toolbelt
